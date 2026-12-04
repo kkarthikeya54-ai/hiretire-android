@@ -1,0 +1,32 @@
+node_modules
+dist
+.env
+.env.local
+*.local
+.playwright-mcp
+dev-dist
+.freebuff/
+
+# local dev artifacts
+*.log
+tmp-*.cjs
+__manifest-route.cjs
+*.pdf
+*.zip
+users.json
+proxy-test-result.json
+
+# python / build caches
+__pycache__/
+*.pyc
+
+# editor / os junk
+.DS_Store
+Thumbs.db
+
+# capacitor / android build output
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/public/

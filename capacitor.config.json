@@ -1,0 +1,9 @@
+{
+  "appId": "com.hiretire.app",
+  "appName": "HireTire",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#F7FAFF" }
+  }
+}
